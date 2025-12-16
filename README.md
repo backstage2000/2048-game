@@ -7,4 +7,7 @@
 2048 Game is a browser-based implementation of the classic 2048 puzzle game built with vanilla JavaScript.
 The project demonstrates core JavaScript logic, DOM manipulation, and game state management.
 
-Tech stack: HTML, CSS, JavaScript, Git
+Tech stack:
+-HTML
+-CSS
+-JavaScript
