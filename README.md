@@ -11,3 +11,6 @@ Tech stack:
 -HTML
 -CSS
 -JavaScript
+
+
+![Preview](./src/images/reference.png)
